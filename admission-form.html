@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admission Form</title>
+</head>
+<body>
+    <h2>Student Admission Form</h2>
+
+    <form> 
+
+        <fieldset>
+            <legend>Personal Information</legend>
+            <label>Full Name:</label><br>
+            <input type ="text" name="fullname" maxlength="50 required<br><br>
+
+            <lebel> Date of Birth: </lebel><br>
+                <input type="date" name="DOB" required<br><br>
+               
+            <lebel>Gender :</lebel><br>
+            <input type="radio" name="gender" value="Male" required>Male
+           <input type="radio" name="gender" value="Female">Female<br><br>
+
+        </fieldset>
+        <br>
+        <fieldset>
+            <legend>Course Selection</legend>
+            <label>select Your Department :</label><br>
+            <select name ="Department" required>
+                <option Value=" ">--Choose Department --</option> 
+                <option Value="cse">Computer Science</option> 
+                <option Value="EEE">Electrical Engineering</option>
+                <option Value="BBA">Buisness Administration</option>  
+            </select><br><br>
+
+            <lebel>Interests:</lebel><br>
+            <input type="checkbox" name="interests" value="programming"> programming<br>
+            <input type="checkbox" name="interests" value="research"> research<br>
+            <input type="checkbox" name="interests" value="Sports"> sports<br>
+            <input type="checkbox" name="interests" value="Music"> Music<br><br>
+            
+            
+             </fieldset>
+             <fieldset>
+                <legend>Contact Information</legend>
+                <label>Email :</label><br>
+                <input type="email" name="email" required<br><br>
+                <label>Phone number :</label><br>
+                <input type="tel" name="phone" maxlength="11" <br><br>
+
+                
+             </fieldset>
+
+             <fieldset>
+                <legend>Document Upload</legend>
+                <lebel>Upload Resume :</lebel><br>
+                <input type="file" name ="resume" required<br><br>
+
+                <lebel>Upload Transcript :</lebel><br>
+                <input type="file" name ="Transcript" required<br><br>
+
+             </fieldset>
+             <br>
+
+             <input type ="submit" value="submit">
+             <input type ="reset" value ="Reset">
+    </form>
+    
+</body>
+</html>
