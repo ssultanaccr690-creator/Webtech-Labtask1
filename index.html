@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Analyzer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <h1>Text Analyzer</h1>
+
+    <textarea id="textInput" placeholder="Write or paste text..."></textarea>
+
+    <button onclick="analyzeText()"><B>Analyze</B></button>
+
+    <div id="output" class="result"></div>
+
+    <script>
+        function analyzeText() {
+            let text = document.getElementById("textInput").value;
+
+            
+            if (text.trim() === "") {
+                document.getElementById("output").innerHTML = "Enter text first!";
+                return;
+            }
+
+        
+            let charCount = text.length;
+            let wordCount = text.trim().split(/\s+/).length;
+
+            
+            let reversed = text.split("").reverse().join("");
+
+            
+            document.getElementById("output").innerHTML = "Characters: " + charCount + "<br>" +"Words: " + wordCount + "<br><br>" +"Reversed:<br>" + reversed;
+        }
+    </script>
+    
+</body>
+</html>
